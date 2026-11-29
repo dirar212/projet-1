@@ -1,5 +1,5 @@
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   background-color: #dfcbcb;
   max-width: 600px;
   margin: 40px auto;
@@ -25,16 +25,15 @@ ul {
   list-style: none;
   padding: 0;
 }
-.liens{
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-
+.liens {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
-a{
-    background-color: white;
-    justify-content: center;
-    padding: 5px 5px;
-    border-radius: 5px; 
-       text-decoration: none;
+a {
+  background-color: white;
+  justify-content: center;
+  padding: 5px 5px;
+  border-radius: 5px;
+  text-decoration: none;
 }
