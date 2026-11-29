@@ -31,6 +31,7 @@ ul {
   gap: 10px;
 }
 a {
+    color: #161fa3;
   background-color: white;
   justify-content: center;
   padding: 5px 5px;
